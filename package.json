@@ -1,0 +1,23 @@
+{
+  "name": "command-line-crud-auth",
+  "version": "1.0.0",
+  "description": "A Node.js command-line application for file-based CRUD operations and user authentication",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nodejs",
+    "cli",
+    "crud",
+    "authentication",
+    "file-system",
+    "command-line"
+  ],
+  "author": "Student",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
